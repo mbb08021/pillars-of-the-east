@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How to Play · Pillar of the East</title>
+<meta name="description" content="How to play Pillar of the East, a free Masonic learning game for your phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0b1330;--blue:#16245a;--card:#1b2a66;--gold:#f0c159;--gold2:#b08a3e;--ivory:#f6eedb;--mute:#c9c3b2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,#22306a,var(--deep) 60%) fixed,var(--deep);color:var(--ivory);font:500 17px/1.6 Nunito,system-ui,sans-serif;padding:0 0 env(safe-area-inset-bottom)}
+a{color:var(--gold)}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+header{text-align:center;padding:calc(28px + env(safe-area-inset-top)) 0 8px}
+header svg{width:96px;height:96px;filter:drop-shadow(0 0 18px rgba(240,193,89,.45))}
+h1{font:800 clamp(30px,8vw,44px)/1.1 Cinzel,Georgia,serif;color:var(--gold);margin:10px 0 6px}
+.lead{color:var(--mute);margin:0 auto 18px;max-width:34ch}
+.play{display:inline-block;padding:14px 30px;border-radius:999px;background:linear-gradient(#f6d47f,#e0a93a);color:#1a1a2e;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.35);min-height:48px}
+.play:active{transform:translateY(1px)}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,19,48,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(240,193,89,.25);margin:22px 0 8px}
+nav ul{list-style:none;margin:0 auto;padding:10px 14px;display:flex;gap:8px;overflow-x:auto;max-width:720px;scrollbar-width:none}
+nav ul::-webkit-scrollbar{display:none}
+nav a{display:block;white-space:nowrap;padding:8px 14px;border:1px solid rgba(240,193,89,.4);border-radius:999px;text-decoration:none;font-weight:700;font-size:15px}
+section{background:linear-gradient(var(--card),#16225a);border:1px solid rgba(240,193,89,.25);border-radius:18px;padding:20px 20px 10px;margin:18px 0;scroll-margin-top:70px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+h2{font:800 24px/1.2 Cinzel,Georgia,serif;color:var(--gold);margin:0 0 12px;display:flex;align-items:center;gap:10px}
+h2 .n{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:800 16px Nunito,sans-serif}
+h3{font:800 18px Nunito,sans-serif;color:var(--ivory);margin:16px 0 4px}
+p{margin:0 0 12px}
+ol,ul.list{padding-left:22px;margin:0 0 12px}
+li{margin:0 0 8px}
+b{color:var(--gold);font-weight:800}
+.moves{display:grid;gap:10px;margin:4px 0 14px}
+.move{display:flex;gap:14px;align-items:flex-start;background:rgba(11,19,48,.45);border-radius:14px;padding:12px 14px}
+.move .ic{flex:none;width:46px;height:46px;border-radius:50%;background:rgba(240,193,89,.14);border:1.5px solid var(--gold2);display:grid;place-items:center}
+.move .ic svg{width:26px;height:26px;stroke:var(--gold);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.move div{flex:1}
+.move strong{display:block;color:var(--ivory);font-weight:800}
+.tip{border-left:4px solid var(--gold);background:rgba(240,193,89,.09);border-radius:0 12px 12px 0;padding:10px 14px;margin:6px 0 14px}
+kbd{font:700 14px ui-monospace,monospace;background:var(--ivory);color:#1a1a2e;border-radius:6px;padding:1px 7px;box-shadow:0 2px 0 #a99f87}
+table{width:100%;border-collapse:collapse;margin:4px 0 14px;font-size:16px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid rgba(240,193,89,.18);vertical-align:top}
+th{color:var(--gold);font-weight:800}
+details{background:rgba(11,19,48,.45);border-radius:12px;margin:0 0 10px;padding:0 14px}
+summary{cursor:pointer;font-weight:800;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font-size:22px;line-height:1}
+details[open] summary:after{content:"−"}
+details p{padding-bottom:4px}
+footer{text-align:center;padding:24px 0 40px;color:var(--mute);font-size:15px}
+footer .play{margin:6px 0 18px}
+.sig{font:800 18px Cinzel,Georgia,serif;letter-spacing:.14em;color:var(--ivory);margin:14px 0 2px}
+.motto{font:italic 700 22px Georgia,serif;color:var(--gold);margin:0 0 14px}
+@media print{body{background:#fff;color:#111}nav,.play{display:none}section{background:none;border:1px solid #999;box-shadow:none;break-inside:avoid}h1,h2,b,th,.motto{color:#7a5a14}.move,.tip,details{background:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+ <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#f0c159" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="14" r="5"/><path d="M46 19L20 86M54 19l26 67"/><path d="M22 55l28 28 28-28"/></g><text x="50" y="67" font-size="22" fill="#f0c159" font-family="Georgia,serif" font-weight="700" text-anchor="middle">G</text></svg>
+ <h1>How to Play</h1>
+ <p class="lead">Pillar of the East is a free Masonic learning game. Enter the lodge, search out its hidden lights, and learn what each emblem teaches.</p>
+ <a class="play" href="index.html">Play the game</a>
+</header>
+
+<nav aria-label="Sections"><ul>
+ <li><a href="#start">Getting started</a></li>
+ <li><a href="#move">Moving</a></li>
+ <li><a href="#find">Finding lights</a></li>
+ <li><a href="#learn">Lessons</a></li>
+ <li><a href="#prove">Proficiency</a></li>
+ <li><a href="#degrees">Degrees</a></li>
+ <li><a href="#more">More to do</a></li>
+ <li><a href="#sound">Sound and voice</a></li>
+ <li><a href="#help">Troubleshooting</a></li>
+</ul></nav>
+
+<main class="wrap">
+
+<section id="start">
+ <h2><span class="n">1</span>Getting started</h2>
+ <ol>
+  <li><b>Open the game</b> in your phone's web browser. There's nothing to download and no account to create.</li>
+  <li><b>Tap the doors.</b> You'll hear three knocks, the doors open, and the Worshipful Master welcomes you. Tap again to continue, or tap <b>Skip</b> at any time.</li>
+  <li><b>Choose a degree.</b> Start with <b>Entered Apprentice</b>. Fellowcraft opens when you finish it, and Master Mason after that.</li>
+  <li><b>Answer the two questions</b> before you enter: your jurisdiction, and whether you have received that degree in your lodge.</li>
+  <li><b>Read the chapter card</b> and tap <b>Begin</b>. Each chapter tells you what to look for.</li>
+ </ol>
+ <div class="tip">Your progress saves itself on your phone. To pick up where you left off, open the game again and tap <b>Load</b>.</div>
+</section>
+
+<section id="move">
+ <h2><span class="n">2</span>Moving around the lodge</h2>
+ <p>On most phones you see the lodge in 3D, as if you were standing in it.</p>
+ <div class="moves">
+  <div class="move"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="9"/></svg></span><div><strong>Hold to walk</strong>Hold your thumb still on the screen for a moment and you walk forward. A gold ring appears under your thumb.</div></div>
+  <div class="move"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg></span><div><strong>Slide to turn</strong>While holding, slide your thumb left or right to turn as you walk. Slide it down to step back.</div></div>
+  <div class="move"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 19V5M8 9l4-4 4 4"/></svg></span><div><strong>Lift to stop</strong>Take your thumb off the screen and you stop.</div></div>
+  <div class="move"><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><strong>Drag to look around</strong>A quick drag turns your view without moving you.</div></div>
+  <div class="move"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><strong>Tap the floor</strong>Tap any spot on the floor and you walk there by yourself.</div></div>
+ </div>
+ <h3>The Tracing Board map</h3>
+ <p>Tap the round compass at the top right to unroll a map of the lodge. <b>Tap a place</b> to walk there, or <b>press and slide your marker</b> (the circle that shows where you are) to walk wherever your finger goes. Tap its close button to roll it up again.</p>
+ <h3>On a laptop</h3>
+ <p>Use <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or the arrow keys to walk and <kbd>Q</kbd> <kbd>E</kbd> to turn. Drag with the mouse to look, and click the floor to walk there. <kbd>Space</kbd> asks for a hint, <kbd>M</kbd> turns the music on or off, <kbd>B</kbd> opens the Lodge Book, and <kbd>Esc</kbd> closes a card.</p>
+ <div class="tip">On an older phone the game may show a flat map of the lodge instead of the 3D room. Everything still works: tap a place or slide your marker to walk.</div>
+</section>
+
+<section id="find">
+ <h2><span class="n">3</span>Finding the lights</h2>
+ <p>Each emblem of the degree is hidden in the lodge as a <b>glowing light</b>. Find them all to finish the degree.</p>
+ <ul class="list">
+  <li><b>Walk close</b> to a light and tap it to receive its emblem.</li>
+  <li><b>Tap a light far away</b> and the game names it and walks you toward it. Tap it again when you are close.</li>
+  <li><b>Listen.</b> A few lights can't be seen from a distance. Follow the soft chime as you get near.</li>
+  <li>The <b>book</b> at the top of the screen shows how many you have found. Tap it to see your list, read a lesson again, or ask for a hint on one emblem.</li>
+ </ul>
+ <h3>Seek Light: your hints</h3>
+ <p>Tap <b>Seek Light</b> at the bottom of the screen when you're stuck. Each hint narrows the search: first the part of the room, then a circle on the floor, then a beam of light. You have three hints, and they refill over time.</p>
+</section>
+
+<section id="learn">
+ <h2><span class="n">4</span>Reading the lessons</h2>
+ <p>Each emblem opens a card with its lesson, drawn from the public Masonic monitors. The Mentor reads it aloud.</p>
+ <ul class="list">
+  <li><b>From the archives</b> adds a little history.</li>
+  <li><b>Connections</b> show how the emblem links to others you've found. Tap one to read it.</li>
+  <li><b>Underlined words</b> open the glossary, which explains Masonic terms in plain English.</li>
+  <li>Tap <b>Hear it again</b> to replay the lesson, or <b>So mote it be</b> to continue.</li>
+ </ul>
+</section>
+
+<section id="prove">
+ <h2><span class="n">5</span>Proving your proficiency</h2>
+ <p>At the end of each chapter you answer three questions about what you've just learned. You need <b>every answer right</b> to go on to the next chapter, the game's 90% standard.</p>
+ <p>Every answer comes with its explanation, read aloud. If you miss one, read the explanation and try again as often as you like. The questions come back in a different order.</p>
+</section>
+
+<section id="degrees">
+ <h2><span class="n">6</span>The three degrees</h2>
+ <table>
+  <tr><th>Degree</th><th>Chapters</th><th>Emblems</th></tr>
+  <tr><td>Entered Apprentice</td><td>7</td><td>24</td></tr>
+  <tr><td>Fellowcraft</td><td>3</td><td>10</td></tr>
+  <tr><td>Master Mason</td><td>4</td><td>15</td></tr>
+ </table>
+ <p>Each degree opens when you finish the one before it. When you complete a degree, the Worshipful Master congratulates you from the East, and you move up a chair on the way to the East: Junior Steward, then Senior Steward, then Junior Deacon.</p>
+ <h3>The road to the East</h3>
+ <p>After the three degrees, three more chairs are earned by keeping up the work:</p>
+ <table>
+  <tr><th>Chair</th><th>How to earn it</th></tr>
+  <tr><td>Senior Deacon</td><td>Keep a seven-day Daily Instruction streak.</td></tr>
+  <tr><td>Senior Warden</td><td>Collect every lore card.</td></tr>
+  <tr><td>Worshipful Master</td><td>Prove every lesson: answer each emblem's question correctly in Daily Instruction.</td></tr>
+ </table>
+ <p>The title screen always shows your next chair and how close you are.</p>
+ <div class="tip">Before each degree the game asks whether you've received it in your lodge. You're welcome to play either way. It simply helps the game respect the experience your lodge will give you.</div>
+</section>
+
+<section id="more">
+ <h2><span class="n">7</span>More to do</h2>
+ <details><summary>Lodge Tour: learn as you walk</summary><p>A guided walk around the lodge. The Mentor takes you from one emblem to the next, with no clock and no searching. It's a good place to start.</p></details>
+ <details><summary>Practice Lodge</summary><p>Play the Entered Apprentice lodge at your own pace, with no clock.</p></details>
+ <details><summary>Daily Instruction</summary><p>Three questions a day to keep what you've learned fresh. Questions you miss come back sooner, and ones you know come back less often. Answer every day to build a streak.</p></details>
+ <details><summary>Lodge Challenge</summary><p>A race for your lodge. Everyone who enters the same code plays the same lodge, with the lights in new places and the clock running. Enter your lodge number on the title screen and the game suggests a code for the day. Share it with your Brethren and compare times on the <b>Lodge board</b>.</p></details>
+ <details><summary>Lodge Night Quiz</summary><p>For education night: two to four teams pass one phone around, or play on a laptop shown on a screen. Every answer comes with its explanation.</p></details>
+ <details><summary>The Tracing Board</summary><p>Open it from Settings. Tap any symbol on the board to read what it means.</p></details>
+ <details><summary>Lore album</summary><p>Collect cards of Masonic history by answering the Secretary's questions, dressing the rough ashlar, finding the daily jewel and completing degrees.</p></details>
+</section>
+
+<section id="sound">
+ <h2><span class="n">8</span>Sound and voice</h2>
+ <ul class="list">
+  <li>The <b>Mentor</b> and the <b>Worshipful Master</b> read every message aloud in a deep male voice, using the voices built into your phone.</li>
+  <li>The <b>organ</b> plays as the game opens and fades away after the first spoken words. Tap the music button at the top to turn it back on.</li>
+  <li>In <b>Settings</b> you can turn the voice off, choose a different voice, change how fast it speaks, or tap <b>Hear a sample</b>.</li>
+ </ul>
+</section>
+
+<section id="help">
+ <h2><span class="n">9</span>Troubleshooting</h2>
+ <details><summary>I can't move</summary><p>Hold your thumb <b>still</b> on the screen for a moment; if it moves, the game thinks you want to look around instead. You can also tap a spot on the floor, or open the map with the compass at the top right and tap a place.</p></details>
+ <details><summary>A menu pops up when I hold my thumb down</summary><p>Lift your thumb and try again on the lodge view itself, not on a button or the words at the top.</p></details>
+ <details><summary>I can't hear the voice</summary><p>Check that your phone isn't on silent and the volume is up. On an iPhone, flip the silent switch on the side. Then make sure the voice is on in Settings.</p></details>
+ <details><summary>The game says there's no male voice</summary><p>Your phone needs a male English voice installed. On an <b>iPhone</b>, open Settings, then Accessibility, Spoken Content, Voices, English, and download a male voice such as Evan or Nathan (Enhanced). On <b>Android</b>, open Settings, search for "Text-to-speech", choose Google's speech engine, and install a male English voice. Then return to the game and tap <b>Check again</b>.</p></details>
+ <details><summary>I see a flat map instead of the 3D lodge</summary><p>Your phone or browser can't show the 3D view. The game still works fully on the map: tap a place or slide your marker to walk, and tap a light to receive it.</p></details>
+ <details><summary>My progress is gone</summary><p>Progress is saved in the browser you played in. Use the same phone and the same browser, and open the same web address. Private or incognito browsing doesn't keep progress.</p></details>
+ <details><summary>I can't find the last light</summary><p>Open the book at the top of the screen to see which emblems are missing, and tap one to ask for a hint. Or tap <b>Seek Light</b>: each hint gets more exact.</p></details>
+</section>
+
+<section id="privacy">
+ <h2><span class="n">10</span>Privacy</h2>
+ <p>The game collects no information about you. Your progress stays on your own phone, and nothing is sent anywhere.</p>
+</section>
+
+</main>
+
+<footer class="wrap">
+ <a class="play" href="index.html">Enter the lodge</a>
+ <p class="sig" id="lodgeSig"></p>
+ <p class="motto" id="lodgeMotto"></p>
+ <p>Pillar of the East, created by Martin Bogardus.<br>Questions or ideas? Write to <a href="mailto:webmaster@stonelodge890.com">webmaster@stonelodge890.com</a></p>
+</footer>
+<script>
+/* YOUR LODGE: edit to match the LODGE block in index.html. Leave name empty ('') to show no lodge. */
+const LODGE={name:'Stone Lodge',number:'890',motto:'Ask. Seek. Belong.'};
+(function(){const s=document.getElementById('lodgeSig'),m=document.getElementById('lodgeMotto');
+ if(LODGE.name){s.textContent=LODGE.name.toUpperCase()+(LODGE.number?' No. '+LODGE.number:'')}else s.remove();
+ if(LODGE.name&&LODGE.motto){m.textContent=LODGE.motto}else m.remove()})();
+</script>
+</body>
+</html>
